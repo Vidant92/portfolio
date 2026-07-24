@@ -95,7 +95,7 @@ export function Hero() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.name}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-line text-ink-muted transition-all duration-300 hover:-translate-y-1 hover:border-accent hover:text-accent"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-paper-raised text-ink-muted transition-all duration-300 hover:-translate-y-0.5 hover:border-accent hover:text-accent shadow-sm"
                 >
                   <social.icon className="h-3.5 w-3.5" />
                 </a>

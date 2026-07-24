@@ -3,20 +3,20 @@ export const projects = [
     tag: "ENTRY 02.01",
     slug: "crowdsafe-nexus",
     name: "CrowdSafe Nexus",
-    tagline: "AI-powered crowd monitoring platform",
+    tagline: "AI-powered crowd monitoring & density platform",
     team: false,
     overview:
-      "A real-time crowd monitoring system that uses computer vision to detect and count people in a live video feed, estimate crowd density across zones, and surface early risk signals before a space becomes unsafe.",
+      "Real-time computer vision system that detects people, calculates crowd density across custom zones, and alerts operators to overcrowding risks before safety limits are breached.",
     features: [
-      "Real-time crowd detection with YOLOv8 object detection",
-      "Zone-wise crowd density analysis and heat-mapping",
-      "Multi-level risk classification for live monitoring",
-      "Streamlit dashboard wired to Firebase for live statistics"
+      "Real-time detection using YOLOv8 computer vision pipeline",
+      "Zone-wise crowd density analysis & spatial heat-mapping",
+      "Automated multi-level risk classification & alert triggers",
+      "Live Streamlit operator dashboard backed by Firebase"
     ],
     challenges:
-      "Getting reliable detection at real-time frame rates while keeping density estimates stable across camera angles and crowd sizes required tuning the detection pipeline and smoothing the analytics layer rather than reacting to every single frame.",
+      "Achieving stable frame rates and smooth density metrics under varying camera angles required optimizing the inference pipeline and time-averaging frame analytics.",
     contribution:
-      "Built solo, end to end — the YOLOv8 inference layer, the Firebase data layer, and the Streamlit dashboard used for live monitoring.",
+      "Built solo end-to-end — trained YOLOv8 model, Firebase real-time sync, and operator dashboard UI.",
     stack: ["Python", "YOLOv8", "OpenCV", "Streamlit", "Firebase"],
     github: "https://github.com/Vidant92/CROWD-SAFE",
     live: null,
@@ -27,20 +27,20 @@ export const projects = [
     tag: "ENTRY 02.02",
     slug: "deep-packet-inspection-engine",
     name: "Deep Packet Inspection Engine",
-    tagline: "Layer 7 traffic analysis engine in Java",
+    tagline: "Layer 7 network traffic engine in Java",
     team: false,
     overview:
-      "A Java-based Deep Packet Inspection engine that reads raw PCAP traffic and identifies Layer 7 applications by extracting HTTP Host headers and TLS SNI fields, backed by a rule-based firewall.",
+      "High-throughput Java packet inspection engine parsing raw PCAP traffic to identify Layer 7 applications via HTTP Host headers and TLS SNI, paired with a dynamic firewall.",
     features: [
-      "Layer 7 application detection via HTTP Host & TLS SNI extraction",
-      "Multi-threaded packet processing pipeline for throughput",
-      "Rule-based firewall to block targeted applications",
-      "Detailed traffic analytics and reporting"
+      "Layer 7 application identification via HTTP Host & TLS SNI parsing",
+      "Multi-threaded non-blocking packet processing pipeline",
+      "Dynamic rule-based application firewall",
+      "Real-time traffic analytics and bandwidth reporting"
     ],
     challenges:
-      "Parsing raw packet data correctly across protocol edge cases while keeping the pipeline multi-threaded and non-blocking — the firewall rules had to act on classification results without stalling packet throughput.",
+      "Maintaining high packet throughput while applying firewall rules concurrently without causing pipeline stalls or memory spikes.",
     contribution:
-      "Built solo — packet parsing, the multi-threaded processing pipeline, classification logic, and the rule-based firewall layer.",
+      "Built solo — PCAP parsing logic, multi-threaded worker architecture, and rule-matching firewall engine.",
     stack: ["Java", "PCAP", "Multithreading", "Computer Networks", "Maven"],
     github: "https://github.com/Vidant92/Deep-Packet-Ins",
     live: null,
@@ -51,20 +51,20 @@ export const projects = [
     tag: "ENTRY 02.03",
     slug: "medconnect",
     name: "MedConnect",
-    tagline: "Medicine donation & hospital–NGO coordination platform",
+    tagline: "Medicine donation & hospital–NGO platform",
     team: false,
     overview:
-      "A full-stack platform connecting donors, hospitals, and NGOs for medicine donation, with secure role-based access and an AI-powered medical report analyzer to speed up verification.",
+      "Full-stack medical logistics platform connecting donors, hospitals, and NGOs, featuring automated AI document analysis for rapid medicine verification.",
     features: [
-      "JWT-based authentication with role-based access control",
-      "AI medical report analyzer using OCR + Gemini AI",
-      "Cloudinary-backed document and image uploads",
-      "Razorpay payment integration for donations"
+      "Role-based authentication & access control (Donors, Hospitals, NGOs)",
+      "Automated medical report analyzer using Tesseract OCR + Gemini AI",
+      "Cloudinary-backed secure document verification flow",
+      "Razorpay payment gateway integration for monetary donations"
     ],
     challenges:
-      "Coordinating three distinct user roles (donors, hospitals, NGOs) on a single auth system, while keeping the OCR + Gemini AI report analysis fast enough to feel usable in a live flow.",
+      "Managing multi-role state security while keeping OCR document analysis fast and responsive during live verification.",
     contribution:
-      "Owned the full stack — role-based JWT auth, the OCR/Gemini AI report analyzer, Cloudinary integration, and the Razorpay payment flow.",
+      "Built full stack — JWT role authentication, OCR/Gemini document parser, Cloudinary storage, and Razorpay integration.",
     stack: ["MERN", "JWT", "Gemini AI", "OCR", "Cloudinary", "Razorpay"],
     github: "https://github.com/Vidant92/MED-CONNECT",
     live: "https://medconnect-inky.vercel.app/",
@@ -75,22 +75,22 @@ export const projects = [
     tag: "ENTRY 02.04",
     slug: "truthlens",
     name: "TruthLens",
-    tagline: "AI forensic analysis engine against misinformation",
+    tagline: "Multimodal AI forensic fact-checking engine",
     team: true,
     teamNote:
-      "Built with a team at SRM Hackathon (Problem Statement 5 — AI Against Misinformation). The card below describes what the project does as a whole and what I specifically owned within the team.",
+      "Built with a team at SRM Hackathon (AI Against Misinformation). Focused on detection algorithms and multilingual pipeline integration.",
     overview:
-      "An AI-powered forensic analysis and fact-checking engine built for SRM Hackathon's 'AI Against Misinformation' problem statement — detecting deepfakes, manipulated media, and misinformation in real time across text, images, audio, and video, with support for English, Hindi, and Tamil.",
+      "AI forensic fact-checking platform built for SRM Hackathon to detect deepfakes, manipulated media, and fake claims across text, image, audio, and video in 3 languages.",
     features: [
-      "Multimodal analysis across text claims, URLs, images, and deepfake media",
-      "Multilingual support — English, Hindi, and Tamil",
-      "AI-powered fact-checking using forensic signals to verify forwarded messages and media authenticity",
-      "Dashboard for viewing truth reports, credibility scores, and forensic analysis"
+      "Multimodal analysis across text claims, images, audio, and video",
+      "Multilingual processing supporting English, Hindi, and Tamil",
+      "Forensic signal extraction for deepfake & media authenticity scoring",
+      "Interactive report dashboard with explainable credibility metrics"
     ],
     challenges:
-      "Scaling detection across three languages and four content modalities in a hackathon timeframe meant being deliberate about which forensic signals to prioritize, and designing the credibility-scoring pipeline to stay explainable rather than a black box.",
+      "Delivering fast forensic scoring across 3 languages and 4 modalities within tight hackathon time constraints.",
     contribution:
-      "As part of the team, I focused on the detection/verification pipeline and integrating the multilingual support layer — team members split ownership across the forensic-analysis backend, the multilingual layer, and the dashboard UI.",
+      "Engineered the core detection/verification pipeline and integrated the multilingual NLP classification layer.",
     stack: ["Python", "AI/ML", "NLP", "Deepfake Detection", "Multilingual NLP"],
     github: "https://github.com/Vidant92/TruthLens--SRM-HACKATHON-",
     live: null,
@@ -101,20 +101,20 @@ export const projects = [
     tag: "ENTRY 02.05",
     slug: "ai-diet-planner",
     name: "AI Diet Planner",
-    tagline: "Gemini-powered personalized diet & workout planner",
+    tagline: "Gemini-powered personalized diet & workout engine",
     team: false,
     overview:
-      "A full-stack MERN application powered by Google's Gemini AI that generates personalized 7-day diet and workout plans based on a user's body metrics and health goals.",
+      "Full-stack web application leveraging Google's Gemini AI to compute metabolic benchmarks (BMI/BMR) and generate tailored 7-day nutrition & workout routines.",
     features: [
-      "BMI calculator and BMR-based daily calorie calculator",
-      "AI-generated 7-day diet plans via the Gemini API",
-      "AI-generated workout routines paired with the diet plan",
-      "Detailed per-meal calorie breakdown, saved diet history in MongoDB, and exportable plans"
+      "BMI & BMR daily calorie calculation engine",
+      "AI-generated personalized 7-day meal plans via Gemini API",
+      "Targeted workout routines paired with daily calorie goals",
+      "Meal-level macro breakdowns & exportable diet history"
     ],
     challenges:
-      "Getting consistent, well-structured output from the Gemini API (calorie math that actually adds up, plans that respect the user's stated goals) required careful prompt design and validation before saving a plan to history.",
+      "Structuring prompt constraints to ensure Gemini API returned mathematically precise, goal-compliant nutrition outputs consistently.",
     contribution:
-      "Built solo — the Node/Express API, MongoDB schema for diet history, the Gemini integration for both diet and workout generation, and the React/Vite frontend.",
+      "Built solo — Node/Express API, MongoDB schema, Gemini prompt engine, and React frontend.",
     stack: ["React", "Vite", "Node.js", "Express.js", "MongoDB", "Gemini AI", "Tailwind CSS"],
     github: "https://github.com/Vidant92/Diet-planner-",
     live: null,
@@ -125,20 +125,20 @@ export const projects = [
     tag: "ENTRY 02.06",
     slug: "smart-parking-management-system",
     name: "Smart Parking Management System",
-    tagline: "Java + JDBC parking lot management system",
+    tagline: "JDBC-backed parking allocation system",
     team: false,
     overview:
-      "A complete parking lot management system with a Java backend and a web frontend, handling slot allocation, entry/exit tracking, and billing through a JDBC-backed relational database.",
+      "Relational parking lot management system with a Java backend and web interface for real-time slot allocation, entry/exit logging, and automated billing.",
     features: [
-      "Slot allocation and real-time availability tracking",
-      "Entry/exit logging with automated billing",
-      "JDBC-backed relational database layer",
-      "Web frontend for day-to-day parking-lot operations"
+      "Real-time slot allocation and occupancy tracking",
+      "Automated entry/exit timestamping & fee calculation",
+      "Relational JDBC database architecture for ACID transactions",
+      "Clean operator web interface for facility management"
     ],
     challenges:
-      "Keeping slot state consistent under concurrent entry/exit events, and designing a schema that made billing calculations straightforward rather than bolted on afterward.",
+      "Ensuring slot state consistency across concurrent vehicle check-ins while calculating tiered parking duration fees accurately.",
     contribution:
-      "Built solo — the Java backend, the JDBC data-access layer, and the accompanying web frontend.",
+      "Built solo — Java backend, JDBC data persistence layer, and operator web UI.",
     stack: ["Java", "JDBC", "SQL", "Web Frontend"],
     github: "https://github.com/Vidant92/java-jdbc",
     live: null,

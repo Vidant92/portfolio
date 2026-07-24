@@ -5,31 +5,27 @@ export default {
     extend: {
       colors: {
         paper: {
-          DEFAULT: "#F6F4EF",
-          raised: "#FCFCFB"
+          DEFAULT: "#F5EFE6",
+          raised: "#FFFDFC"
         },
         ink: {
-          DEFAULT: "#161616",
-          muted: "#5F6368",
-          onDeep: "#F6F4EF"
+          DEFAULT: "#1D1D1D",
+          muted: "#666666",
+          onDeep: "#F5EFE6"
         },
         accent: {
-          DEFAULT: "#2563EB",
-          hover: "#1D4ED8",
-          soft: "#EFF6FF",
-          deep: "#1D4ED8"
-        },
-        orange: {
-          DEFAULT: "#FF6A3D",
-          soft: "#FFF4F0"
+          DEFAULT: "#8A5A44",
+          hover: "#6F4434",
+          soft: "#F0EAE1",
+          deep: "#6F4434"
         },
         deep: {
-          DEFAULT: "#111827",
-          raised: "#1F2937"
+          DEFAULT: "#1D1D1D",
+          raised: "#2A2A2A"
         },
-        line: "#E4DED4",
-        lineDeep: "rgba(255,255,255,0.12)",
-        success: "#16A34A"
+        line: "#E6DED3",
+        lineDeep: "rgba(230,222,211,0.5)",
+        success: "#2E8B57"
       },
       fontFamily: {
         display: ["'Fraunces'", "serif"],
@@ -38,10 +34,10 @@ export default {
       },
       backgroundImage: {
         "dot-texture":
-          "radial-gradient(circle, rgba(22,22,22,0.07) 1px, transparent 1px)"
+          "radial-gradient(circle, rgba(29,29,29,0.06) 1px, transparent 1px)"
       },
       backgroundSize: {
-        dots: "22px 22px"
+        dots: "24px 24px"
       },
       keyframes: {
         float: {
@@ -62,9 +58,9 @@ export default {
         shimmer: "shimmer 1.8s infinite linear"
       },
       boxShadow: {
-        card: "0 1px 2px rgba(22,22,22,0.03), 0 12px 32px -12px rgba(22,22,22,0.08)",
-        cardHover: "0 4px 12px rgba(22,22,22,0.06), 0 20px 40px -16px rgba(22,22,22,0.12)",
-        glowAccent: "0 0 0 1px rgba(37,99,235,0.15), 0 16px 40px -12px rgba(37,99,235,0.25)"
+        card: "0 10px 30px rgba(0,0,0,0.05)",
+        cardHover: "0 14px 40px rgba(0,0,0,0.08)",
+        glowAccent: "0 0 0 1px rgba(138,90,68,0.15), 0 12px 32px -10px rgba(138,90,68,0.2)"
       }
     }
   },

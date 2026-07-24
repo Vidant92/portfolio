@@ -59,7 +59,7 @@ export function CodingProfiles() {
           <p className="font-mono text-[9px] uppercase tracking-widest text-accent font-semibold">GitHub contribution activity</p>
           <div className="mt-5 p-1.5 border border-line/60 bg-paper/20 rounded-xl">
             <StatImage
-              src="https://ghchart.rshah.org/216e39/Vidant92"
+              src="https://ghchart.rshah.org/2E8B57/Vidant92"
               alt="Vidant Bhardwaj GitHub contribution graph"
               className="border border-line/45 rounded-lg bg-white/70 p-2"
             />

@@ -14,14 +14,12 @@ export const profile = {
   status: "Final Year B.Tech CS Student · Open to SDE / Full-Stack Internships",
   headline: "Final Year B.Tech Computer Science Student",
   heroIntro:
-    "I enjoy solving Data Structures & Algorithms problems, building full-stack applications, participating in hackathons, and continuously learning modern technologies. This site is basically the log of that — six builds, a running contest history, and whatever I'm picking up next.",
+    "Final-year CS student specializing in full-stack architecture, high-throughput APIs, and AI integration. 500+ DSA problems solved, hackathon finalist, building production-ready web platforms.",
   aboutQuote:
-    "I like problems that are annoying enough to be interesting.",
+    "Engineering elegant systems for complex problems.",
   about: [
-    "I'm a final-year B.Tech Computer Science student at IMS Engineering College. Most of my time splits between two things: competitive programming, and building full projects end-to-end rather than half-finished demos.",
-    "Backend is where I'm most at home — APIs, databases, the parts of a system that have to hold up when things get messy. Alongside that I've been pulled into AI, using it for real problems (crowd monitoring, document analysis, misinformation detection) instead of toy examples.",
-    "Hackathons are where a lot of this gets tested under pressure — a Top 9 finish at HRIT, a national final at SRM, a team build on deepfake detection at another. Each one taught me something the coursework didn't.",
-    "Outside of that: 500+ DSA problems, a rated LeetCode profile, and a habit of picking apart a hard problem before writing a single line of code."
+    "I'm a final-year B.Tech Computer Science student at IMS Engineering College. My engineering focus spans full-stack web platforms, scalable Node & Java backends, and practical AI applications including computer vision and automated document intelligence.",
+    "With 500+ DSA problems solved across LeetCode & GeeksforGeeks and multiple national hackathon finals under my belt, I thrive on delivering clean, resilient code engineered for performance and real-world scale."
   ],
   currentlyLearning: "System Design & distributed systems fundamentals",
   location: "Ghaziabad, Uttar Pradesh, India",

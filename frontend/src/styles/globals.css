@@ -11,8 +11,8 @@ body {
 }
 
 ::selection {
-  background: rgba(37, 99, 235, 0.15);
-  color: #161616;
+  background: rgba(138, 90, 68, 0.15);
+  color: #1D1D1D;
 }
 
 ::-webkit-scrollbar {
@@ -22,13 +22,13 @@ body {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #DCD5C9;
+  background: #D9CFCE;
   border-radius: 999px;
-  border: 2px solid #F6F4EF;
+  border: 2px solid #F5EFE6;
 }
 
 :focus-visible {
-  outline: 2px solid #2563EB;
+  outline: 2px solid #8A5A44;
   outline-offset: 3px;
   border-radius: 3px;
 }
@@ -54,7 +54,7 @@ body {
   }
 
   .section-pad {
-    @apply py-24 sm:py-32 lg:py-36;
+    @apply py-28 sm:py-36 lg:py-40;
   }
 
   .log-label {
@@ -71,27 +71,27 @@ body {
   }
 
   .card {
-    @apply rounded-2xl border border-line bg-paper-raised transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] shadow-sm;
+    @apply rounded-2xl border border-line bg-paper-raised transition-all duration-300 ease-out shadow-[0_10px_30px_rgba(0,0,0,0.05)];
   }
 
   .card-hover {
-    @apply hover:-translate-y-1.5 hover:shadow-md hover:border-accent/30;
+    @apply hover:-translate-y-[3px] hover:shadow-[0_14px_40px_rgba(0,0,0,0.08)] hover:border-accent/40;
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 font-mono text-xs uppercase tracking-wider text-white transition-all duration-300 hover:bg-accent-hover hover:shadow-md active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#8A5A44] px-6 py-3 font-mono text-xs uppercase tracking-wider text-white transition-all duration-300 hover:bg-[#6F4434] active:scale-[0.98] shadow-sm;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-paper-raised px-6 py-3 font-mono text-xs uppercase tracking-wider text-ink transition-all duration-300 hover:border-accent/40 hover:bg-accent-soft/50 hover:text-accent active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-[#E6DED3] bg-[#FFFDFC] px-6 py-3 font-mono text-xs uppercase tracking-wider text-[#1D1D1D] transition-all duration-300 hover:border-[#8A5A44]/50 hover:bg-[#F0EAE1] active:scale-[0.98] shadow-sm;
   }
 
   .chip {
-    @apply rounded-full border border-line bg-paper-raised px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-ink-muted transition-colors hover:border-accent/30 hover:text-accent;
+    @apply rounded-full border border-line bg-paper-raised px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-ink-muted transition-colors hover:border-accent/40 hover:text-accent;
   }
 
   .accent-underline {
-    background-image: linear-gradient(rgba(37, 99, 235, 0.12), rgba(37, 99, 235, 0.12));
+    background-image: linear-gradient(rgba(138, 90, 68, 0.12), rgba(138, 90, 68, 0.12));
     background-repeat: no-repeat;
     background-size: 100% 0.35em;
     background-position: 0 88%;
