@@ -33,7 +33,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.08 }}
-              className="mt-6 flex items-center gap-2 font-mono text-[10px] uppercase tracking-wider text-ink-muted bg-accent-soft border border-accent/10 px-3 py-1.5 rounded-full w-fit"
+              className="mt-6 flex items-center gap-2 font-mono text-[10px] uppercase tracking-wider text-ink-muted bg-accent-soft border border-accent/15 px-3 py-1.5 rounded-full w-fit"
             >
               <span className="relative flex h-1.5 w-1.5">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-success opacity-75" />

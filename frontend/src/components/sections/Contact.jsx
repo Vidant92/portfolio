@@ -130,7 +130,7 @@ export function Contact() {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="flex w-full items-center justify-center gap-2 rounded-full bg-ink px-7 py-3.5 text-xs font-mono uppercase tracking-wider text-paper transition-all duration-300 hover:bg-accent hover:text-white disabled:opacity-70"
+                  className="flex w-full items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 text-xs font-mono uppercase tracking-wider text-white transition-all duration-300 hover:bg-accent-hover disabled:opacity-70 shadow-sm"
                 >
                   {status === "sending" && (
                     <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="flex items-center gap-2">

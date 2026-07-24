@@ -11,8 +11,8 @@ body {
 }
 
 ::selection {
-  background: rgba(255, 82, 44, 0.15);
-  color: #121314;
+  background: rgba(37, 99, 235, 0.15);
+  color: #161616;
 }
 
 ::-webkit-scrollbar {
@@ -22,13 +22,13 @@ body {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #E0D8CB;
+  background: #DCD5C9;
   border-radius: 999px;
-  border: 2px solid #FAF8F5;
+  border: 2px solid #F6F4EF;
 }
 
 :focus-visible {
-  outline: 2px solid #FF522C;
+  outline: 2px solid #2563EB;
   outline-offset: 3px;
   border-radius: 3px;
 }
@@ -75,23 +75,23 @@ body {
   }
 
   .card-hover {
-    @apply hover:-translate-y-1.5 hover:shadow-md hover:border-ink/15;
+    @apply hover:-translate-y-1.5 hover:shadow-md hover:border-accent/30;
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3 font-mono text-xs uppercase tracking-wider text-paper transition-all duration-300 hover:bg-accent hover:text-white active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3 font-mono text-xs uppercase tracking-wider text-white transition-all duration-300 hover:bg-accent-hover hover:shadow-md active:scale-[0.98];
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink/10 bg-transparent px-6 py-3 font-mono text-xs uppercase tracking-wider text-ink transition-all duration-300 hover:border-ink hover:bg-ink/5 active:scale-[0.98];
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-paper-raised px-6 py-3 font-mono text-xs uppercase tracking-wider text-ink transition-all duration-300 hover:border-accent/40 hover:bg-accent-soft/50 hover:text-accent active:scale-[0.98];
   }
 
   .chip {
-    @apply rounded-full border border-line bg-paper/50 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-ink-muted transition-colors hover:border-ink/20 hover:text-ink;
+    @apply rounded-full border border-line bg-paper-raised px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-ink-muted transition-colors hover:border-accent/30 hover:text-accent;
   }
 
   .accent-underline {
-    background-image: linear-gradient(rgba(255, 82, 44, 0.12), rgba(255, 82, 44, 0.12));
+    background-image: linear-gradient(rgba(37, 99, 235, 0.12), rgba(37, 99, 235, 0.12));
     background-repeat: no-repeat;
     background-size: 100% 0.35em;
     background-position: 0 88%;

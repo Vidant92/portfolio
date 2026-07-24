@@ -61,7 +61,7 @@ export function Navbar() {
               key={link.href}
               onClick={() => goTo(link.href)}
               className={`relative rounded-full px-4 py-2 font-mono text-xs uppercase tracking-wide transition-colors ${
-                active === link.href ? "text-ink" : "text-ink-muted hover:text-ink"
+                active === link.href ? "text-accent font-semibold" : "text-ink-muted hover:text-ink"
               }`}
             >
               {active === link.href && (
@@ -80,13 +80,13 @@ export function Navbar() {
           <a
             href="/resume.pdf"
             download
-            className="hidden items-center gap-2 rounded-full border border-ink/10 bg-transparent px-5 py-2 font-mono text-[11px] uppercase tracking-wider text-ink transition-all duration-300 hover:border-accent hover:bg-accent hover:text-paper md:inline-flex"
+            className="hidden items-center gap-2 rounded-full border border-line bg-paper-raised px-5 py-2 font-mono text-[11px] uppercase tracking-wider text-ink transition-all duration-300 hover:border-accent hover:bg-accent hover:text-white md:inline-flex shadow-sm"
           >
             <Download className="h-3 w-3" />
             Résumé
           </a>
           <button
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-line lg:hidden"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-paper-raised lg:hidden"
             onClick={() => setMobileOpen((v) => !v)}
             aria-label="Toggle menu"
           >
@@ -108,7 +108,7 @@ export function Navbar() {
                 key={link.href}
                 onClick={() => goTo(link.href)}
                 className={`rounded-xl px-4 py-3 text-left font-mono text-sm ${
-                  active === link.href ? "bg-accent-soft text-ink" : "text-ink-muted"
+                  active === link.href ? "bg-accent-soft text-accent font-semibold" : "text-ink-muted"
                 }`}
               >
                 {link.label}
@@ -117,7 +117,7 @@ export function Navbar() {
             <a
               href="/resume.pdf"
               download
-              className="mt-1 flex items-center justify-center gap-2 rounded-full border border-ink/10 bg-ink px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-paper transition-all duration-300 hover:bg-accent"
+              className="mt-1 flex items-center justify-center gap-2 rounded-full border border-line bg-accent px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-white transition-all duration-300 hover:bg-accent-hover"
             >
               <Download className="h-3 w-3" />
               Download résumé

@@ -35,7 +35,7 @@ export function Loader() {
             <motion.path
               d="M20 30 L20 90 M20 30 L45 30 Q60 30 60 45 Q60 60 45 60 L20 60 M60 60 L85 90 M75 30 L100 90 M87.5 60 L62.5 60"
               fill="none"
-              stroke="#FF5A36"
+              stroke="#2563EB"
               strokeWidth="4"
               strokeLinecap="round"
               strokeLinejoin="round"
