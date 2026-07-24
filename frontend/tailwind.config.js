@@ -5,26 +5,26 @@ export default {
     extend: {
       colors: {
         paper: {
-          DEFAULT: "#FAF7F2",
+          DEFAULT: "#FAF8F5",
           raised: "#FFFFFF"
         },
         ink: {
-          DEFAULT: "#14171C",
-          muted: "#5B6169",
-          onDeep: "#F4F1EA"
+          DEFAULT: "#121314",
+          muted: "#6E6D68",
+          onDeep: "#FAF8F5"
         },
         accent: {
-          DEFAULT: "#FF5A36",
-          soft: "#FFE4DB",
-          deep: "#E8431F"
+          DEFAULT: "#FF522C",
+          soft: "#FFF0EC",
+          deep: "#E5401D"
         },
         deep: {
-          DEFAULT: "#12181F",
-          raised: "#1B222B"
+          DEFAULT: "#18191A",
+          raised: "#222325"
         },
-        line: "#E4DFD4",
-        lineDeep: "rgba(244,241,234,0.12)",
-        success: "#3F7A57"
+        line: "#E7E1D7",
+        lineDeep: "rgba(255,255,255,0.08)",
+        success: "#2D6A4F"
       },
       fontFamily: {
         display: ["'Fraunces'", "serif"],

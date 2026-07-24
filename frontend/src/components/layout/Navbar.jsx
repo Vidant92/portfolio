@@ -80,17 +80,17 @@ export function Navbar() {
           <a
             href="/resume.pdf"
             download
-            className="hidden items-center gap-2 rounded-full bg-ink px-5 py-2.5 font-mono text-xs text-paper transition-colors hover:bg-accent md:inline-flex"
+            className="hidden items-center gap-2 rounded-full border border-ink/10 bg-transparent px-5 py-2 font-mono text-[11px] uppercase tracking-wider text-ink transition-all duration-300 hover:border-accent hover:bg-accent hover:text-paper md:inline-flex"
           >
-            <Download className="h-3.5 w-3.5" />
+            <Download className="h-3 w-3" />
             Résumé
           </a>
           <button
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-line lg:hidden"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-line lg:hidden"
             onClick={() => setMobileOpen((v) => !v)}
             aria-label="Toggle menu"
           >
-            {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+            {mobileOpen ? <X className="h-3.5 w-3.5" /> : <Menu className="h-3.5 w-3.5" />}
           </button>
         </div>
       </nav>
@@ -117,9 +117,9 @@ export function Navbar() {
             <a
               href="/resume.pdf"
               download
-              className="mt-1 flex items-center gap-2 rounded-xl bg-ink px-4 py-3 font-mono text-sm text-paper"
+              className="mt-1 flex items-center justify-center gap-2 rounded-full border border-ink/10 bg-ink px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-paper transition-all duration-300 hover:bg-accent"
             >
-              <Download className="h-3.5 w-3.5" />
+              <Download className="h-3 w-3" />
               Download résumé
             </a>
           </motion.div>

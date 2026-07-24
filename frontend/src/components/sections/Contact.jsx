@@ -41,17 +41,14 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="bg-deep text-ink-onDeep">
+    <section id="contact" className="bg-paper text-ink">
       <div className="shell section-pad">
         <RevealOnScroll>
-          <span className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.22em] text-ink-onDeep/60">
-            <span className="h-[6px] w-[6px] rounded-full bg-accent" />
-            Entry 05 — Contact
-          </span>
-          <h2 className="heading-display mt-4 text-4xl text-ink-onDeep sm:text-5xl lg:text-6xl">
-            Let&apos;s build something worth logging
+          <span className="log-label">Entry 06 — Contact</span>
+          <h2 className="heading-display mt-4 text-4xl text-ink sm:text-5xl lg:text-6xl leading-tight">
+            Let&apos;s build something <span className="font-display italic font-light text-accent">worth logging</span>
           </h2>
-          <p className="mt-4 max-w-lg text-ink-onDeep/70">
+          <p className="mt-4 max-w-lg text-sm sm:text-base text-ink-muted leading-relaxed">
             Open to SDE and full-stack internship conversations — reach out and I&apos;ll reply
             within a day.
           </p>
@@ -63,21 +60,21 @@ export function Contact() {
               <a
                 key={method.name}
                 href={method.href}
-                className="flex items-center gap-4 rounded-2xl border border-lineDeep bg-deep-raised p-5 transition-transform duration-300 hover:-translate-y-1"
+                className="flex items-center gap-4 rounded-2xl border border-line bg-paper-raised p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/30 shadow-sm"
               >
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5">
-                  <method.icon className="h-5 w-5 text-accent" />
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-accent-soft border border-accent/10">
+                  <method.icon className="h-4.5 w-4.5 text-accent" />
                 </span>
                 <div>
-                  <p className="font-mono text-[11px] text-ink-onDeep/60">{method.name}</p>
-                  <p className="font-medium text-ink-onDeep">{method.value}</p>
+                  <p className="font-mono text-[9px] uppercase tracking-wider text-ink-muted/60">{method.name}</p>
+                  <p className="font-semibold text-ink text-sm sm:text-base mt-0.5">{method.value}</p>
                 </div>
               </a>
             ))}
 
-            <div className="rounded-2xl border border-lineDeep bg-deep-raised p-5">
-              <p className="font-mono text-[11px] text-ink-onDeep/60">Elsewhere</p>
-              <div className="mt-3 flex flex-wrap gap-2">
+            <div className="rounded-2xl border border-line bg-paper-raised p-5 shadow-sm">
+              <p className="font-mono text-[9px] uppercase tracking-wider text-ink-muted/60">Elsewhere</p>
+              <div className="mt-4 flex flex-wrap gap-2">
                 {socials.map((social) => (
                   <a
                     key={social.name}
@@ -85,9 +82,9 @@ export function Contact() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.name}
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-lineDeep text-ink-onDeep/70 transition-colors hover:border-accent hover:text-accent"
+                    className="flex h-9 w-9 items-center justify-center rounded-full border border-line text-ink-muted transition-colors hover:border-accent hover:text-accent bg-paper/20"
                   >
-                    <social.icon className="h-4 w-4" />
+                    <social.icon className="h-3.5 w-3.5" />
                   </a>
                 ))}
               </div>
@@ -97,7 +94,7 @@ export function Contact() {
           <RevealOnScroll delay={0.1}>
             <form
               onSubmit={handleSubmit}
-              className="space-y-5 rounded-2xl border border-lineDeep bg-deep-raised p-6 sm:p-8"
+              className="space-y-5 rounded-2xl border border-line bg-paper-raised p-6 sm:p-8 shadow-sm"
             >
               <Field label="Name">
                 <input
@@ -105,7 +102,7 @@ export function Contact() {
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
                   placeholder="Your name"
-                  className="w-full bg-transparent text-sm text-ink-onDeep outline-none placeholder:text-ink-onDeep/40"
+                  className="w-full bg-transparent text-sm text-ink outline-none placeholder:text-ink-muted/30"
                 />
               </Field>
               <Field label="Email">
@@ -115,7 +112,7 @@ export function Contact() {
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
                   placeholder="you@example.com"
-                  className="w-full bg-transparent text-sm text-ink-onDeep outline-none placeholder:text-ink-onDeep/40"
+                  className="w-full bg-transparent text-sm text-ink outline-none placeholder:text-ink-muted/30"
                 />
               </Field>
               <Field label="Message">
@@ -125,7 +122,7 @@ export function Contact() {
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   placeholder="Tell me about the opportunity or idea..."
-                  className="w-full resize-none bg-transparent text-sm text-ink-onDeep outline-none placeholder:text-ink-onDeep/40"
+                  className="w-full resize-none bg-transparent text-sm text-ink outline-none placeholder:text-ink-muted/30"
                 />
               </Field>
 
@@ -133,29 +130,29 @@ export function Contact() {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="flex w-full items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 text-sm font-semibold text-deep transition-all duration-300 hover:brightness-110 disabled:opacity-70"
+                  className="flex w-full items-center justify-center gap-2 rounded-full bg-ink px-7 py-3.5 text-xs font-mono uppercase tracking-wider text-paper transition-all duration-300 hover:bg-accent hover:text-white disabled:opacity-70"
                 >
                   {status === "sending" && (
                     <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="flex items-center gap-2">
-                      <Send className="h-4 w-4" />
+                      <Send className="h-3.5 w-3.5 animate-pulse" />
                       Sending...
                     </motion.span>
                   )}
                   {status === "sent" && (
                     <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="flex items-center gap-2">
-                      <CheckCircle2 className="h-4 w-4" />
+                      <CheckCircle2 className="h-3.5 w-3.5" />
                       Message sent!
                     </motion.span>
                   )}
                   {status === "fallback" && (
                     <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="flex items-center gap-2">
-                      <CheckCircle2 className="h-4 w-4" />
-                      Opening your mail app...
+                      <CheckCircle2 className="h-3.5 w-3.5" />
+                      Opening mail client...
                     </motion.span>
                   )}
                   {status === "idle" && (
                     <>
-                      <Send className="h-4 w-4" />
+                      <Send className="h-3.5 w-3.5" />
                       Send Message
                     </>
                   )}
@@ -172,10 +169,10 @@ export function Contact() {
 function Field({ label, children }) {
   return (
     <label className="block">
-      <span className="mb-2 block font-mono text-[11px] tracking-wide text-ink-onDeep/50">
+      <span className="mb-2 block font-mono text-[9px] uppercase tracking-wider text-ink-muted/50">
         {label}
       </span>
-      <div className="rounded-xl border border-lineDeep bg-white/[0.03] px-4 py-3 transition-colors focus-within:border-accent">
+      <div className="rounded-xl border border-line/75 bg-paper/20 px-4 py-3 transition-all duration-300 focus-within:border-accent/40 focus-within:bg-paper/40">
         {children}
       </div>
     </label>
